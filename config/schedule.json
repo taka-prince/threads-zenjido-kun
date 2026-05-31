@@ -1,0 +1,26 @@
+{
+  "times": {
+    "morning": "07:00",
+    "noon": "12:00",
+    "evening": "19:00"
+  },
+
+  "auto_theme": true,
+
+  "weekly_themes": {
+    "monday":    ["生産性向上", "朝活・習慣化", "ビジネス思考"],
+    "tuesday":   ["読書・学習", "インプット術", "本から学ぶ"],
+    "wednesday": ["副業の始め方", "時間管理", "仕事効率化"],
+    "thursday":  ["マーケティング", "発信力", "SNS活用"],
+    "friday":    ["お金の考え方", "投資・資産形成", "副業収益化"],
+    "saturday":  ["ライフスタイル", "自己投資", "週末の過ごし方"],
+    "sunday":    ["振り返り・気づき", "モチベーション", "来週の準備"]
+  },
+
+  "post_style": {
+    "min_chars": 150,
+    "max_chars": 350,
+    "include_question": true,
+    "include_hashtags": false
+  }
+}
